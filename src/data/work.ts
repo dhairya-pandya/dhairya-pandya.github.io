@@ -87,11 +87,27 @@ export const experience: OrgGroup[] = [
         competitions: [
           {
             name: "Google - The Gemma 4 Developer Agent Competition",
-            detail: "Bronze medal, 454th",
+            detail: "Bronze medal, 454th of 7,238 teams",
             status: "bronze",
             url: "https://www.kaggle.com/competitions/gemma-4-developer-agent",
             writeup:
-              "Bronze medal with team getalife(). Finished 454th on the private leaderboard, which is preliminary until results are verified, with a score of 0.17 over 32 entries. The task was to post-train Gemma 4 into a coding agent for everyday hardware.",
+              "Bronze medal with team getalife(). Finished 454th of 7,238 teams on the private leaderboard, which is preliminary until results are verified, with a score of 0.17 over 32 entries. The task was to post-train Gemma 4 into a coding agent for everyday hardware.",
+          },
+          {
+            name: "Generalist Gaming Agent",
+            detail: "Rank 79 of 1,403 teams",
+            status: "ongoing",
+            url: "https://www.kaggle.com/competitions/generalist-gaming-agent",
+            writeup:
+              "Live. Public leaderboard rank 79 of 1,403 teams, score 0.358 over 9 entries. One offline agent that plays 32 unfamiliar real-time browser games, hosted by GARC.",
+          },
+          {
+            name: "Enveda CASMI 2026 - Molecule ID From Mass Spectra",
+            detail: "Rank 1,311 of 6,657 teams",
+            status: "ongoing",
+            url: "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
+            writeup:
+              "Live. Public leaderboard rank 1,311 of 6,657 teams, score 0.511 over 15 entries. Predicting 2D chemical structures as SMILES from LC-MS/MS spectra, scored by MRR@25.",
           },
           {
             name: "Santa 2025 — Christmas Tree Packing Challenge",
