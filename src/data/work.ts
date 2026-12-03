@@ -87,7 +87,7 @@ export const experience: OrgGroup[] = [
         competitions: [
           {
             name: "Google - The Gemma 4 Developer Agent Competition",
-            detail: "Bronze medal, 454th of 7,238 teams",
+            detail: "Bronze, 454th of 7,238 teams",
             status: "bronze",
             url: "https://www.kaggle.com/competitions/gemma-4-developer-agent",
             writeup:
