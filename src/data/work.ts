@@ -24,7 +24,7 @@ export type Maturity = "deployed" | "shipped" | "prototype" | "archived";
 export interface Competition {
   name: string;
   detail: string;
-  status: "ranked" | "ongoing";
+  status: "ranked" | "ongoing" | "bronze";
   writeup: string;
   url?: string;
 }
@@ -88,7 +88,7 @@ export const experience: OrgGroup[] = [
           {
             name: "Google - The Gemma 4 Developer Agent Competition",
             detail: "Bronze medal, 454th",
-            status: "ranked",
+            status: "bronze",
             url: "https://www.kaggle.com/competitions/gemma-4-developer-agent",
             writeup:
               "Bronze medal with team getalife(). Finished 454th on the private leaderboard, which is preliminary until results are verified, with a score of 0.17 over 32 entries. The task was to post-train Gemma 4 into a coding agent for everyday hardware.",
@@ -104,10 +104,10 @@ export const experience: OrgGroup[] = [
           {
             name: "Biohub — Cell Tracking During Development",
             detail: "993rd of almost 4,000 teams",
-            status: "ongoing",
+            status: "ranked",
             url: "https://www.kaggle.com/competitions/biohub-cell-tracking-during-development",
             writeup:
-              "Detecting and tracking zebrafish cells through 3D space and time as the embryo develops. Sitting 993rd of almost 4,000 teams on the leaderboard right now. Nowadays I think probing beats genuinely novel approaches: find out what the model is actually using before trying to invent something new.",
+              "Detecting and tracking zebrafish cells through 3D space and time as the embryo develops. Finished 993rd of almost 4,000 teams. Nowadays I think probing beats genuinely novel approaches: find out what the model is actually using before trying to invent something new.",
           },
         ],
       },

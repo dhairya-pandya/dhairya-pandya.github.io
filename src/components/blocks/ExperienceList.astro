@@ -118,6 +118,7 @@ import { experience, dateRange, humanDuration } from "../../data/work";
                                   class:list={[
                                     "comp-dot",
                                     c.status === "ongoing" && "comp-dot--live",
+                                    c.status === "bronze" && "comp-dot--bronze",
                                   ]}
                                   aria-hidden="true"
                                 />
@@ -249,13 +250,20 @@ import { experience, dateRange, humanDuration } from "../../data/work";
   .comp-dot--live {
     background-color: var(--color-live);
   }
-  .comp-dot--live::after {
+  .comp-dot--bronze {
+    background-color: #cd7f32;
+  }
+  .comp-dot--live::after,
+  .comp-dot--bronze::after {
     content: "";
     position: absolute;
     inset: -3px;
     border-radius: 999px;
     border: 1px solid var(--color-live);
     animation: comp-pulse 2.4s var(--ease-in-out) infinite;
+  }
+  .comp-dot--bronze::after {
+    border-color: #cd7f32;
   }
   @keyframes comp-pulse {
     0% {
@@ -269,7 +277,8 @@ import { experience, dateRange, humanDuration } from "../../data/work";
     }
   }
   @media (prefers-reduced-motion: reduce) {
-    .comp-dot--live::after {
+    .comp-dot--live::after,
+    .comp-dot--bronze::after {
       animation: none;
     }
   }
