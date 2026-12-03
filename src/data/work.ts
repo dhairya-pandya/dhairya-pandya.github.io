@@ -86,6 +86,14 @@ export const experience: OrgGroup[] = [
         chips: ["Pandas", "NumPy", "EDA", "Optimization", "Jupyter"],
         competitions: [
           {
+            name: "Google - The Gemma 4 Developer Agent Competition",
+            detail: "Bronze medal, 454th",
+            status: "ranked",
+            url: "https://www.kaggle.com/competitions/gemma-4-developer-agent",
+            writeup:
+              "Bronze medal with team getalife(). Finished 454th on the private leaderboard, which is preliminary until results are verified, with a score of 0.17 over 32 entries. The task was to post-train Gemma 4 into a coding agent for everyday hardware.",
+          },
+          {
             name: "Santa 2025 — Christmas Tree Packing Challenge",
             detail: "Ranked 539th",
             status: "ranked",
