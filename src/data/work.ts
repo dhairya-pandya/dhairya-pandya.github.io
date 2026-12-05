@@ -87,11 +87,11 @@ export const experience: OrgGroup[] = [
         competitions: [
           {
             name: "Google - The Gemma 4 Developer Agent Competition",
-            detail: "Bronze, 454th of 7,238 teams",
+            detail: "Bronze, 440th of 7,238 teams",
             status: "bronze",
             url: "https://www.kaggle.com/competitions/gemma-4-developer-agent",
             writeup:
-              "Bronze medal with team getalife(). Finished 454th of 7,238 teams on the private leaderboard, which is preliminary until results are verified, with a score of 0.17 over 32 entries. The task was to post-train Gemma 4 into a coding agent for everyday hardware.",
+              "Bronze medal with team getalife(). Finished 440th of 7,238 teams on the final private leaderboard, with a score of 0.17 over 32 entries. The task was to post-train Gemma 4 into a coding agent for everyday hardware.",
           },
           {
             name: "Generalist Gaming Agent",
